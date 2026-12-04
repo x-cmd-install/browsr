@@ -38,7 +38,7 @@ Total: **6,395** lines of code across **47** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 648 · **Forks**: 34 · **Open issues**: 23 · **Contributors**: 4
+- **Stars**: 649 · **Forks**: 34 · **Open issues**: 23 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **6,395** lines of code across **47** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 2 | 2 | 0 | 1 | 0 | 4 |
-| 90d | 2026-09-03 | 2 | 2 | 0 | 1 | 0 | 4 |
-| last180d | 2026-06-05 | 2 | 2 | 0 | 1 | 0 | 4 |
-| 360d | 2025-12-07 | 4 | 5 | 0 | 1 | 0 | 10 |
-| last720d | 2024-12-12 | 6 | 7 | 1 | 3 | 0 | 21 |
+| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 2 | 2 | 0 | 1 | 0 | 4 |
+| 90d | 2026-09-05 | 2 | 2 | 0 | 1 | 0 | 4 |
+| last180d | 2026-06-07 | 2 | 2 | 0 | 1 | 0 | 4 |
+| 360d | 2025-12-09 | 4 | 5 | 0 | 1 | 0 | 10 |
+| last720d | 2024-12-14 | 6 | 7 | 1 | 3 | 0 | 21 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for browsr lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:54:08Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:30:26Z._

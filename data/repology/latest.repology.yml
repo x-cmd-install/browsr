@@ -1,13 +1,12 @@
-- repo: aur
+- repo: nix_stable_25_05
   srcname: browsr
-  binname: browsr
   visiblename: browsr
-  version: 1.26.0
-  origversion: 1.26.0-1
-  status: newest
-  summary: TUI File Browser App
+  version: 1.21.0
+  origversion: null
+  status: outdated
+  summary: File explorer in your terminal
   maintainers:
-    - carlosal1015@aur
+    - figsoda@pm.me
   licenses:
     - MIT
 - repo: nix_stable_24_05
@@ -32,15 +31,16 @@
     - figsoda@pm.me
   licenses:
     - MIT
-- repo: nix_stable_25_05
+- repo: aur
   srcname: browsr
+  binname: browsr
   visiblename: browsr
-  version: 1.21.0
-  origversion: null
-  status: outdated
-  summary: File explorer in your terminal
+  version: 1.26.0
+  origversion: 1.26.0-1
+  status: newest
+  summary: TUI File Browser App
   maintainers:
-    - figsoda@pm.me
+    - carlosal1015@aur
   licenses:
     - MIT
 - repo: nix_stable_25_11
@@ -55,6 +55,17 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: browsr
+  visiblename: browsr
+  version: 1.22.1
+  origversion: null
+  status: outdated
+  summary: File explorer in your terminal
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: browsr
   visiblename: browsr
   version: 1.22.1

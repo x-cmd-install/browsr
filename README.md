@@ -48,12 +48,12 @@ Total: **6,395** lines of code across **47** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 2 | 2 | 0 | 1 | 0 | 4 |
-| 90d | 2026-09-19 | 2 | 2 | 0 | 1 | 0 | 4 |
-| last180d | 2026-06-21 | 2 | 2 | 0 | 1 | 0 | 4 |
-| 360d | 2025-12-23 | 4 | 5 | 0 | 1 | 0 | 10 |
-| last720d | 2024-12-28 | 6 | 7 | 1 | 3 | 0 | 21 |
+| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 2 | 2 | 0 | 1 | 0 | 4 |
+| 90d | 2026-09-20 | 2 | 2 | 0 | 1 | 0 | 4 |
+| last180d | 2026-06-22 | 2 | 2 | 0 | 1 | 0 | 4 |
+| 360d | 2025-12-24 | 4 | 5 | 0 | 1 | 0 | 10 |
+| last720d | 2024-12-29 | 6 | 7 | 1 | 3 | 0 | 21 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for browsr lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:18:10Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:12:30Z._

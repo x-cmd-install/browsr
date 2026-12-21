@@ -48,12 +48,12 @@ x install browsr
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 2 | 1 | 0 | 1 | 0 | 1 |
-| 90d | 2026-09-21 | 2 | 2 | 0 | 1 | 0 | 4 |
-| last180d | 2026-06-23 | 2 | 2 | 0 | 1 | 0 | 4 |
-| 360d | 2025-12-25 | 4 | 5 | 0 | 1 | 0 | 10 |
-| last720d | 2024-12-30 | 6 | 7 | 1 | 3 | 0 | 21 |
+| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 2 | 1 | 0 | 1 | 0 | 1 |
+| 90d | 2026-09-22 | 2 | 2 | 0 | 1 | 0 | 4 |
+| last180d | 2026-06-24 | 2 | 2 | 0 | 1 | 0 | 4 |
+| 360d | 2025-12-26 | 4 | 5 | 0 | 1 | 0 | 10 |
+| last720d | 2024-12-31 | 6 | 7 | 1 | 3 | 0 | 21 |
 
 ## Release 资产
 
@@ -61,6 +61,14 @@ x install browsr
 |------|-----:|----------|
 | [browsr-1.26.0-py3-none-any.whl](https://github.com/juftin/browsr/releases/download/v1.26.0/browsr-1.26.0-py3-none-any.whl) | 36.3 KiB | `other` |
 | [browsr-1.26.0.tar.gz](https://github.com/juftin/browsr/releases/download/v1.26.0/browsr-1.26.0.tar.gz) | 9.2 MiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/browsr) 上共有 **8** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `1.22.1` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -71,4 +79,4 @@ browsr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T04:58:29Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:35:19Z._
